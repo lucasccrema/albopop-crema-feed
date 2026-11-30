@@ -5,9 +5,26 @@
     <link>https://www.facebook.com/albopopcrema</link>
     <description>Gli atti dell'Albo Pretorio del Comune di Crema, riassunti in linguaggio semplice. Riassunti automatici da OpenAI: fa fede solo l'atto originale. Se non hai un RSS reader, segui la pagina Facebook https://www.facebook.com/albopopcrema </description>
     <language>it-it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:01:55 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:00:23 +0100</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://lucasccrema.github.io/albopop-crema-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Atti di altri enti 2026/3165: Concorso pubblico per un posto di Istruttore di Polizia Locale al Comune di Gussola</title>
+      <link>https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8538287</link>
+      <guid isPermaLink="true">https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8538287</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:23 +0100</pubDate>
+      <dc:creator>Ufficio Archivio e Protocollo</dc:creator>
+      <category>Atti di altri enti</category>
+      <category>Ufficio Archivio e Protocollo</category>
+      <category>concorso pubblico</category>
+      <category>polizia locale</category>
+      <category>lavoro comunale</category>
+      <category>assunzione</category>
+      <category>bando</category>
+      <category>istruttore</category>
+      <category>scadenza domande</category>
+      <description>&lt;p&gt;Il Comune cerca una persona da assumere a tempo pieno e indeterminato come Istruttore di Polizia Locale, con uno stipendio annuo di 24.670,31 euro lordi più tredicesima. Il concorso si svolge solo con esami e la domanda va presentata online sul portale InPA entro le ore 12:00 di mercoledì 30 dicembre 2026, pagando 10,00 euro tramite PagoPA. Per partecipare servono, tra l'altro, il diploma di scuola superiore quinquennale, la patente B, l'idoneità fisica al servizio e la conoscenza di inglese e informatica. Il bando è stato indetto con determinazione n. 480 del 30/11/2026.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Determinazione 2026/3164: Il Comune di Crema cerca aziende interessate a gestire le entrate comunali e la riscossione delle sanzioni stradali.</title>
       <link>https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8535999</link>
@@ -1646,23 +1663,6 @@
       <category>SINTEL</category>
       <category>progetto esecutivo</category>
       <description>&lt;p&gt;Il Comune ha approvato il progetto esecutivo per rifare la segnaletica stradale in alcune vie cittadini interessate dai lavori di asfaltatura. La spesa totale prevista è di 80.600 euro, di cui 64.928,79 euro per i lavori e 15.671,21 euro per altre somme a disposizione dell'ente. Il prossimo passo è avviare la procedura telematica SINTEL per scegliere la ditta che eseguirà i lavori, che verrà poi affidata con un successivo provvedimento. Il responsabile del procedimento è l'ing. Claudio Bertolasi.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Determinazione 2026/3052: Noleggio di bagni chimici per l'area ex Pierina, affidato alla ditta Sebach S.p.A. Unipersonale</title>
-      <link>https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8514463</link>
-      <guid isPermaLink="true">https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8514463</guid>
-      <pubDate>Wed, 18 Nov 2026 15:54:32 +0100</pubDate>
-      <dc:creator>Paolo Vailati (Ufficio Patrimonio Immobiliare)</dc:creator>
-      <category>Determinazione</category>
-      <category>Ufficio Patrimonio Immobiliare</category>
-      <category>bagni chimici</category>
-      <category>parco ex Pierina</category>
-      <category>noleggio</category>
-      <category>affidamento diretto</category>
-      <category>Sebach</category>
-      <category>servizio verde</category>
-      <category>bilancio 2026</category>
-      <description>&lt;p&gt;Il Comune di Crema noleggia per 12 mesi bagni chimici da mettere nel parco dell'area ex Pierina, per rendere il parco più utilizzabile. Il costo è di 8.280,00 euro più IVA, per un totale di 10.101,60 euro, con la possibilità di rinnovare per un altro anno. Il servizio è affidato in modo diretto alla ditta Sebach S.p.A. Unipersonale di Certaldo (FI), che ha presentato l'offerta tramite la piattaforma SINTEL di Regione Lombardia. La spesa di 1.683,60 euro è registrata nel bilancio 2026, mentre la quota restante sarà impegnata con un atto successivo sul bilancio 2027.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
