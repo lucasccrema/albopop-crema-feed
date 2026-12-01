@@ -5,9 +5,27 @@
     <link>https://www.facebook.com/albopopcrema</link>
     <description>Gli atti dell'Albo Pretorio del Comune di Crema, riassunti in linguaggio semplice. Riassunti automatici da OpenAI: fa fede solo l'atto originale. Se non hai un RSS reader, segui la pagina Facebook https://www.facebook.com/albopopcrema </description>
     <language>it-it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:43:58 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:00:24 +0100</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://lucasccrema.github.io/albopop-crema-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Determinazione 2026/3166: Acquisto di un sistema di controllo accessi per il cancello carraio della Polizia Locale</title>
+      <link>https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8545562</link>
+      <guid isPermaLink="true">https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8545562</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:24 +0100</pubDate>
+      <dc:creator>Stefania Cervieri (Sistemi Informativi)</dc:creator>
+      <category>Determinazione</category>
+      <category>Sistemi Informativi</category>
+      <category>controllo accessi</category>
+      <category>cancello carraio</category>
+      <category>Polizia Locale</category>
+      <category>badge</category>
+      <category>affidamento diretto</category>
+      <category>manutenzione</category>
+      <category>GPI S.p.A.</category>
+      <category>acquisto informatico</category>
+      <description>&lt;p&gt;Il Comune spende 3.022,18 euro, IVA inclusa, per installare un apriporta sul cancello carraio della Polizia Locale, con 2 lettori a badge e manutenzione hardware per 3 anni. Il lavoro viene affidato direttamente alla società GPI S.p.A. di Trento, senza gara, perché il nuovo apparato deve funzionare con il software già in uso (KCAWEB) e con i badge già forniti dalla stessa società. L'importo impegnato per la fornitura e l'installazione è di 2.178,92 euro, mentre la manutenzione verrà impegnata con atti successivi. La spesa sarà pagata entro il 31/12/2027.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Determinazione 2026/3155: Pagamento di 1.610,40 euro al membro esterno della commissione del concorso per 3 agenti di Polizia Locale</title>
       <link>https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8535073</link>
@@ -1645,23 +1663,6 @@
       <category>affidamento associazione</category>
       <category>spettacoli famiglie</category>
       <description>&lt;p&gt;Il Comune affida direttamente all'associazione Alice nella Città APS il coordinamento della rassegna di teatro per famiglie e bambini "Festival Piccole Luci 2026", per un costo di 4.700,00 euro, IVA non applicabile. La scelta si basa sull'esperienza dell'associazione, che da dieci anni coordina attività culturali, teatrali e laboratoriali, e sull'importo ridotto della spesa. La somma è impegnata sul Bilancio 2026 e l'associazione dovrà comunicare il conto corrente dedicato sul quale ricevere i pagamenti.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Determinazione 2026/3054: Affidamento di un servizio di supporto per la rendicontazione di interventi finanziati con fondi PNRR, alla ditta Grafiche E. Gaspari S.R.L.</title>
-      <link>https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8514470</link>
-      <guid isPermaLink="true">https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8514470</guid>
-      <pubDate>Wed, 18 Nov 2026 17:48:55 +0100</pubDate>
-      <dc:creator>Paolo Vailati (Ufficio Patrimonio Immobiliare)</dc:creator>
-      <category>Determinazione</category>
-      <category>Ufficio Patrimonio Immobiliare</category>
-      <category>PNRR</category>
-      <category>affidamento diretto</category>
-      <category>rendicontazione</category>
-      <category>scuole antincendio</category>
-      <category>piattaforma Regis</category>
-      <category>supporto RUP</category>
-      <category>appalti pubblici</category>
-      <description>&lt;p&gt;Il Comune affida direttamente alla ditta Grafiche E. Gaspari S.R.L. un servizio di supporto per inserire dati, rendicontare e monitorare tre interventi di adeguamento antincendio su scuole di Crema, finanziati con fondi PNRR, sulla piattaforma Regis. Il costo è di 4.800,00 euro più IVA al 22%, per un totale di 5.856,00 euro. La spesa è impegnata sul bilancio 2026 e l'affidamento si basa sull'articolo 50, comma 1, lettera b), del D.Lgs. 36/2023. Il CIG del servizio è BDD71CE9C6.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
