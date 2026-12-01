@@ -5,9 +5,25 @@
     <link>https://www.facebook.com/albopopcrema</link>
     <description>Gli atti dell'Albo Pretorio del Comune di Crema, riassunti in linguaggio semplice. Riassunti automatici da OpenAI: fa fede solo l'atto originale. Se non hai un RSS reader, segui la pagina Facebook https://www.facebook.com/albopopcrema </description>
     <language>it-it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:00:23 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:43:58 +0100</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://lucasccrema.github.io/albopop-crema-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Determinazione 2026/3155: Pagamento di 1.610,40 euro al membro esterno della commissione del concorso per 3 agenti di Polizia Locale</title>
+      <link>https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8535073</link>
+      <guid isPermaLink="true">https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8535073</guid>
+      <pubDate>Mon, 30 Nov 2026 21:43:58 +0100</pubDate>
+      <dc:creator>Stefania Cervieri (Servizio Personale e Organizzazione)</dc:creator>
+      <category>Determinazione</category>
+      <category>Servizio Personale e Organizzazione</category>
+      <category>concorso polizia locale</category>
+      <category>commissione concorso</category>
+      <category>compenso commissario</category>
+      <category>pagamento commissione</category>
+      <category>agenti polizia locale</category>
+      <category>concorso pubblico Crema</category>
+      <description>&lt;p&gt;Il Comune paga 1.610,40 euro al Dott. Bocchi Giacomo, che ha fatto parte della commissione esaminatrice del concorso per 3 posti di Agente di Polizia Locale. È un compenso omnicomprensivo, cioè include sia la quota fissa sia quella per ciascun candidato esaminato. Il pagamento avviene con il cedolino dello stipendio e si basa sulla delibera di Giunta n. 197 del 19/10/2020. Il Comune ha inoltre disposto la comunicazione del pagamento al Comune di Treviglio, ente di appartenenza del Dott. Bocchi.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Atti di altri enti 2026/3165: Concorso pubblico per un posto di Istruttore di Polizia Locale al Comune di Gussola</title>
       <link>https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8538287</link>
@@ -1646,23 +1662,6 @@
       <category>supporto RUP</category>
       <category>appalti pubblici</category>
       <description>&lt;p&gt;Il Comune affida direttamente alla ditta Grafiche E. Gaspari S.R.L. un servizio di supporto per inserire dati, rendicontare e monitorare tre interventi di adeguamento antincendio su scuole di Crema, finanziati con fondi PNRR, sulla piattaforma Regis. Il costo è di 4.800,00 euro più IVA al 22%, per un totale di 5.856,00 euro. La spesa è impegnata sul bilancio 2026 e l'affidamento si basa sull'articolo 50, comma 1, lettera b), del D.Lgs. 36/2023. Il CIG del servizio è BDD71CE9C6.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Determinazione 2026/3053: Approvato il progetto per la manutenzione della segnaletica stradale in città nel 2026, per un costo di 80.600 euro</title>
-      <link>https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8514467</link>
-      <guid isPermaLink="true">https://crema.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8514467</guid>
-      <pubDate>Wed, 18 Nov 2026 17:47:49 +0100</pubDate>
-      <dc:creator>Paolo Vailati (Servizio Progettazione Grandi Opere e Direzione Lavori)</dc:creator>
-      <category>Determinazione</category>
-      <category>Servizio Progettazione Grandi Opere e Direzione Lavori</category>
-      <category>segnaletica stradale</category>
-      <category>manutenzione strade</category>
-      <category>asfaltatura</category>
-      <category>lavori pubblici</category>
-      <category>appalto</category>
-      <category>SINTEL</category>
-      <category>progetto esecutivo</category>
-      <description>&lt;p&gt;Il Comune ha approvato il progetto esecutivo per rifare la segnaletica stradale in alcune vie cittadini interessate dai lavori di asfaltatura. La spesa totale prevista è di 80.600 euro, di cui 64.928,79 euro per i lavori e 15.671,21 euro per altre somme a disposizione dell'ente. Il prossimo passo è avviare la procedura telematica SINTEL per scegliere la ditta che eseguirà i lavori, che verrà poi affidata con un successivo provvedimento. Il responsabile del procedimento è l'ing. Claudio Bertolasi.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
